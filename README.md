@@ -11,8 +11,7 @@
 
 ## 📌 Projects
 
-* (Will update soon)
 
 ## 📫 Connect with me
 
-* LinkedIn: (add later)
+* LinkedIn: www.linkedin.com/in/kaneeshkumar
