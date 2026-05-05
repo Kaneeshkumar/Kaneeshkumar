@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Kaneesh 👋
 
-<!--
-**Kaneeshkumar/Kaneeshkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Student at MSRIT
+💻 Interested in DSA and Web Development
 
-Here are some ideas to get you started:
+## 🚀 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* C / C++
+* Data Structures & Algorithms
+* HTML, CSS, JavaScript (learning)
+
+## 📌 Projects
+
+* (Will update soon)
+
+## 📫 Connect with me
+
+* LinkedIn: (add later)
